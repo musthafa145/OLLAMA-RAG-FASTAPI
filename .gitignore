@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Embeddings / generated files
+*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documents
+*.pdf
+*.txt
